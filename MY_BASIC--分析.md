@@ -27,7 +27,7 @@ Lambda 是个好东西，虽然在我的目标里还没找到它的用处但是�
 
 ``` #endif /* MB_ENABLE_CLASS */``` 
 
- #阉割”Import another file
+ ## 阉割”Import another file 
 嵌入式系统经常没有文件系统，并且简单应用也不太需要引入多个文件，因此决定阉割”Import another file”功能 
 
 
